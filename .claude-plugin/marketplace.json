@@ -1,0 +1,15 @@
+{
+  "name": "lembas",
+  "description": "Lembas: token-frugal tools for AI coding agents.",
+  "owner": {
+    "name": "Falah Sheikh",
+    "url": "https://github.com/falahsheikh"
+  },
+  "plugins": [
+    {
+      "name": "lembas",
+      "source": "./",
+      "description": "Token-frugal tools for coding agents: condensed command output, outlines, symbol reads, capped search, compact tree, diff and JSON views."
+    }
+  ]
+}

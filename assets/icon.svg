@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <rect width="1024" height="1024" rx="224" fill="#0b0b0b"/>
+  <!-- a mallorn leaf: one curved blade, a midrib, a few veins -->
+  <g transform="rotate(-38 512 512)">
+    <path d="M512 150 C 700 300, 720 650, 512 874 C 304 650, 324 300, 512 150 Z" fill="#f4f4f2"/>
+    <path d="M512 210 L 512 930" stroke="#0b0b0b" stroke-width="22" stroke-linecap="round" fill="none"/>
+    <g stroke="#0b0b0b" stroke-width="14" stroke-linecap="round" fill="none">
+      <path d="M512 380 Q 580 340 618 300"/>
+      <path d="M512 380 Q 444 340 406 300"/>
+      <path d="M512 510 Q 600 460 650 410"/>
+      <path d="M512 510 Q 424 460 374 410"/>
+      <path d="M512 640 Q 592 596 636 550"/>
+      <path d="M512 640 Q 432 596 388 550"/>
+    </g>
+  </g>
+</svg>

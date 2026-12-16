@@ -1,0 +1,3 @@
+#!/bin/sh
+# Lets Claude Code (which puts a plugin's bin/ on PATH) call plain `lembas`.
+exec node "$(dirname "$0")/lembas.js" "$@"

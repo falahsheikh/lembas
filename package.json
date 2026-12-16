@@ -1,0 +1,37 @@
+{
+  "name": "lembas-mcp",
+  "version": "0.1.0",
+  "description": "One small bite is enough. Token-frugal tools (run, outline, read, search, tree, diff, json) for any AI coding agent, as an MCP server or a CLI.",
+  "type": "module",
+  "bin": {
+    "lembas": "bin/lembas.js"
+  },
+  "files": [
+    "bin",
+    "src",
+    ".claude-plugin",
+    ".mcp.json"
+  ],
+  "scripts": {
+    "test": "node --test test/*.test.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "ai-agents",
+    "claude-code",
+    "codex",
+    "cursor",
+    "tokens",
+    "context-window"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/falahsheikh/lembas.git"
+  },
+  "author": "Falah Sheikh",
+  "license": "MIT"
+}

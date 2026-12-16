@@ -1,0 +1,10 @@
+{
+  "name": "lembas",
+  "version": "0.1.0",
+  "description": "Token-frugal tools for coding agents: condensed command output, outlines, symbol reads, capped search, compact tree, diff and JSON views.",
+  "author": { "name": "Falah Sheikh", "url": "https://github.com/falahsheikh" },
+  "homepage": "https://github.com/falahsheikh/lembas",
+  "repository": "https://github.com/falahsheikh/lembas",
+  "license": "MIT",
+  "keywords": ["tokens", "context", "mcp"]
+}
